@@ -29,7 +29,7 @@ CHUNK_SIZE = 800          # characters per chunk
 CHUNK_OVERLAP = 100       # characters shared between neighbouring chunks
 TOP_K = 4                 # number of chunks retrieved per question
 EMBED_MODEL_NAME = "all-MiniLM-L6-v2"
-GROQ_MODEL = "llama-3.1-8b-instant"
+GROQ_MODEL = "openai/gpt-oss-120b"
 NOT_FOUND_MESSAGE = "I could not find this information in the uploaded document"
 
 SYSTEM_PROMPT = f"""You are a careful assistant that answers questions about an uploaded PDF.
